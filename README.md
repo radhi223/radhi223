@@ -59,9 +59,7 @@ Here is what i have mastered so far
 
 ---
 
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=radhi223&theme=tokyonight&hide_border=true&border_radius=25&date_format=j%20M%5B%20Y%5D&card_width=500&card_height=200" alt="GitHub Streak" />
-  </a>
+ <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=radhi223&theme=tokyonight" alt="GitHub Streak" /></a>
 
   <br/>
   <br/>
